@@ -1,0 +1,12 @@
+{
+  "name": "fundchain",
+  "private": true,
+  "description": "FundChain - vote-to-release crowdfunding dApp",
+  "scripts": {
+    "demo": "node scripts/demo.mjs"
+  },
+  "devDependencies": {
+    "ethers": "^6.17.0",
+    "hardhat": "^2.29.1"
+  }
+}
